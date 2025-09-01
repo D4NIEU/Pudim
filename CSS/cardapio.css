@@ -1,0 +1,333 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+
+/* INICIO HEADER */
+
+.container {
+    width: 100%;  /* Remover a restrição de max-width para que a largura ocupe 100% */
+    margin: 0 auto;
+  }
+  
+
+  .a{
+    position: absolute;
+    z-index: 10;
+    font-weight: bold;
+    color: #946A56;
+    font-size: 22px;
+    padding-left: 22px;
+    display: block;
+    width: 160px;
+    height: 40px;
+    text-decoration: none;
+  }
+  
+  a:hover{
+    color: #fff;
+  }
+  
+  .menu{
+    position: relative;
+    list-style: none;
+    width: 182px;
+    padding: 40px 0;
+    margin: 20px;
+    
+  }
+  .menu:before {
+    content: "";
+    position: absolute;
+    z-index: 10;
+    background: #FFE3D5;
+    height: 100%;
+    width: 182px;
+    margin-top: -40px;
+    -webkit-border-radius: 10px;
+    border-radius: 10px;
+  }
+  .menu li{
+    height: 29px;
+    width: 100%;
+  }
+  .menu li .submenu{
+    width: 152px;
+    height: 180px;
+    padding: 15px;
+    margin-top: 16px;
+    background: #946A56;
+    overflow: hidden;
+    color: #fff;
+    text-align: right;
+    position: absolute;
+    top: 0px;
+    left: 0;
+    opacity: 0;
+    -webkit-transition: 1s left,1s width,1s opacity;
+    transition: 1s left, 1s width, 1s opacity;
+    border-top-right-radius: 10px;
+    -webkit-border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    -webkit-border-bottom-right-radius: 10px;
+  }
+  .menu li:hover .submenu{
+    left: 182px;
+    opacity: 1;
+    width: 276px;
+  }
+  
+  
+  
+  /* Header Section */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #FFE3D5;
+    width: 100%;  /* Garantir que o fundo ocupe 100% da largura da tela */
+    border: #8D553E solid;
+    border-radius: 15px;
+    position: relative;
+    box-sizing: border-box;
+    
+  }
+  
+  .header-logo {
+    display: flex;
+    align-items: center;
+    margin-left: 12%;
+  }
+  
+  .header-image {
+    width: 200px;
+    height: auto;
+    border-radius: 30%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  .main-title {
+    font-size: 50px;  /* Aumentando o tamanho do título */
+    color: #946A56;
+    font-family: 'Merienda', sans-serif;
+  }
+  
+  .contact-info {
+    text-align: right;
+  }
+  
+  .contact-title {
+    font-size: 33px;  /* Aumentando o tamanho do texto de contato */
+    color: #946A56;
+    font-family: 'Gotu', sans-serif;
+    margin-right: 77px;
+  
+  }
+  
+  .social-icons img {
+    
+    width: 80px; /* Aumentando o tamanho dos ícones sociais */
+    height: 64px;
+    cursor: pointer;
+    margin-right: 33px;
+  }
+
+  /* FIM HEADER */
+
+
+/* Container do cardápio */
+.menu-container {
+    width: 100%;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .menu-title {
+    font-size: 60px;
+    color: black;
+    font-family: 'Merienda', sans-serif;
+    margin-bottom: 40px;
+    padding-bottom: 80px;
+  }
+  
+  /* Grid de imagens */
+  .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    grid-template-rows: repeat(5, auto); /* 5 linhas */
+    gap: 80px; /* Espaço entre as imagens */
+    justify-items: center;
+  }
+  
+  /* Estilo para cada item do cardápio */
+  .menu-item {
+    text-align: center;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: #FFF;
+  }
+  
+  .menu-item img {
+    width: 100%;
+    height: auto;
+    border: #946A56 solid;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .menu-item p {
+    margin-top: 10px;
+    font-size: 27px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+  }
+  
+  /* Responsividade */
+  @media (max-width: 768px) {
+    .menu-grid {
+      grid-template-columns: 1fr; /* 1 coluna em telas menores */
+    }
+  }
+
+
+  nav{
+    background-color: #fdedd0;
+    width: 100%;
+    height: 190px;
+  }
+  
+  .titulonav{
+    font-size: 80px;
+    color: #8D553E;
+    text-align: center;
+    box-shadow: black ;
+    font-family: 'Times New Roman', Times, serif;
+    
+  }
+  .segundarionav{
+    color: #a77a69;
+    text-align: center;
+  padding-top: 20px;
+  }
+
+  .valor1{
+  color: #8D553E;
+  font-size: 47px;
+  text-align: center;
+  }
+
+  .valor2{
+    color: black;
+    font-size: 25px;
+    text-align: center;
+    }
+
+
+  .encomendar{
+    background-color: #FFE3D5;
+    border: #8D553E solid 0.5px;
+    color: #946A56;
+    height: 60px;
+    width: auto;
+    font-size: 30px;
+    padding-top: 12px;
+    border-radius: 15px;
+  }
+
+
+  #header{
+    border: #673D2A solid;
+    text-align: center;
+    background-color: #fdedd0;
+    color: #673D2A;
+    width: 250px;
+    padding: 16px;
+    cursor: pointer;
+    border-radius: 15px;
+    text-decoration: none;
+    margin-top: 50px;
+    margin-left: 39%;
+    
+  }
+  
+  #header:hover{
+    background-color: #8D553E;
+    color: whitesmoke;
+    
+  }
+
+
+
+
+    /* INICIO FOOTER */
+
+    .footer {
+        position: relative;
+        width: 100%;
+        background: #FFE3D5;
+        border-radius: 21px;
+        border: 2px solid #946A56;
+        margin-top: 125px;  /* Aumentando a margem superior */
+        padding: 20px 45px;  /* Aumentando o padding para mais espaço interno */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      
+      .footer-title {
+        font-size: 30px;  /* Aumentando o tamanho do título */
+        font-family: 'Gotu', sans-serif;
+        color: #946A56;
+        text-align: justify;
+        width: 60%;
+      }
+      
+      .footer-description {
+        font-size: 25px;  /* Aumentando o tamanho da descrição */
+        font-family: 'Gowun Dodum', sans-serif;
+        color: #946A56;
+        text-align: justify;
+        
+      }
+      
+      .footer-social {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+      }
+      
+      .social-text {
+        font-size: 20px;  /* Aumentando o tamanho do texto */
+        font-family: 'Gotu', sans-serif;
+        color: #946A56;
+        margin-bottom: 10px;  /* Aumentando o espaçamento entre o texto e a conta */
+        
+      }
+      
+      .social-handle {
+        font-size: 28px;  /* Aumentando o tamanho do nome de usuário */
+        font-family: 'Gotu', sans-serif;
+        font-weight: 400;
+        color: #946A56;
+        margin-top: 8px;
+        display: flex;
+        
+      }
+      
+      .social-icon {
+        width: 60px;  /* Aumentando o tamanho do ícone social */
+        height: 55px;
+      }
+      
+      .insta{
+        display: flex;
+        justify-content: space-between;
+        margin-right: 25px;
+        
+      }
+    
+      /* FIM FOOTER */

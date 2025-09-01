@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Melhor pudim</title>
+    <link rel="stylesheet" href="CSS/form.css">
+    <link rel="shortcut icon" href="Img/Home/projeto pudim v2 logo.png" type="image/x-icon">
+</head>
+<body>
+    
+    <div class="container">
+
+        <!-- Header Section -->
+    <header class="header">
+          <ul class="menu" align="left">
+            <li>
+              <a href="cardapio.html" class="a" style="font-family: Arial, Helvetica, sans-serif">Cardápio</a>
+              <div class="submenu">
+                <h1>CARDÁPIO</h1>
+                <p style="font-family: Arial, Helvetica, sans-serif">Contem todos os sabores disponiveis para compra na nossa loja, venha se deliciar!</p>
+              </div>
+            </li>
+            
+            <li>
+              <a href="unidades.html" class="a" style="font-family: Arial, Helvetica, sans-serif">Unidades</a>
+              <div class="submenu">
+                <h1>UNIDADES</h1>
+                <p style="font-family: Arial, Helvetica, sans-serif">Procure a unidade mais próxima de você!</p>
+              </div>
+            </li>
+            
+            <li>
+              <a href="sobrenos.html" class="a" style="font-family: Arial, Helvetica, sans-serif">Sobre nós</a>
+              <div class="submenu">
+                <h1>SOBRE NÓS</h1>
+                <p style="font-family: Arial, Helvetica, sans-serif">Conheça também um pouco da nossa história.</p>
+              </div>
+            </li>
+    
+            <li>
+              <a href="form.html" class="a" style="font-family: Arial, Helvetica, sans-serif">Contato</a>
+              <div class="submenu">
+                <h1>CONTATO</h1>
+                <p style="font-family: Arial, Helvetica, sans-serif">Entre em contato diretamente com um de nossos atendente para tirar dúvidas ou agendar pedidos maiores ou festas no local!</p>
+              </div>
+            </li>
+          </ul>
+    
+          <div class="header-logo">
+            <a href="index.html"><img src="Img/Home/projeto pudim v2 logo.png" class="header-image" alt="Imagem do Pudim"></a>
+          </div>
+          <div class="contact-info">
+            <p class="contact-title">Entre em contato com:</p>
+            <div class="social-icons" style="margin-right: 55px;">
+              <img src="Img/Home/Insta.png" alt="Instagram">
+              <a href="form.html"><img src="Img/Home/Email.png" alt="Email"></a>
+              <a href="https://www.whatsapp.com/?lang=pt_BR" target="_blank"><img src="Img/Home/Whatsapp.png" alt="WhatsApp"></a>
+            </div>
+          </div>
+    </header>
+
+
+
+
+
+    <div class="containeraa" style="margin: 80px;">
+        <h1 id="h1">FORMULÁRIO DE <br> CONTATO</h1>
+    
+        <!-- Formulário de contato -->
+        <section class="contact-form-section" >
+          <form class="contact-form" action="#" method="POST" style="padding: 60px;">
+            <label for="name" class="titulo">NOME:</label>
+            <input type="text" id="name" name="name" placeholder="Digite seu nome" required>
+    
+            <label for="email" class="titulo">E-MAIL:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+
+
+
+            <label for="subject" class="titulo">ASSUNTO:</label>
+        <select class="assunto+" id="subject" name="subject" required onchange="showOptions()">
+          <option value="">Selecione o assunto</option>
+          <option value="encomenda">Tenho uma dúvida</option>
+          <option value="dúvida">Tenho uma reclamação</option>
+          <option value="reclamação">Outro (Escreva na caixa de texto abaixo)</option>
+        </select>
+
+        <!-- Opções de motivo do contato, inicialmente escondidas -->
+        <div id="encomenda-options" class="contact-options" style="display: none;">
+          <label for="encomenda-motivo" class="titulo">MOTIVO DA DÚVIDA:</label>
+          <textarea id="encomenda-motivo" name="encomenda-motivo" rows="4" placeholder="Descreva a sua dúvida"></textarea>
+        </div>
+
+        <div id="duvida-options" class="contact-options" style="display: none;">
+          <label for="duvida-motivo" class="titulo">MOTIVO DA RECLAMAÇÃO:</label>
+          <textarea id="duvida-motivo" name="duvida-motivo" rows="4" placeholder="Descreva sua reclamação"></textarea>
+        </div>
+
+        <div id="reclamacao-options" class="contact-options" style="display: none;">
+          <label for="reclamacao-motivo" class="titulo">OUTRO:</label>
+          <textarea id="reclamacao-motivo" name="reclamacao-motivo" rows="4" placeholder="Descreva o 'outro'"></textarea>
+        </div>
+            
+
+
+            <label for="message" class="titulo">ESCREVA SUA MENSAGEM:</label>
+            <textarea id="message" name="message" rows="5" placeholder="Mensagem" required></textarea>
+    
+            <button type="submit" class="submit-button">Enviar</button>
+          </form>
+        </section>
+      </div>
+
+
+      <footer class="footer">
+        <div>
+        <p class="footer-title"> OMELHORPUDIM.COM.BR</p>
+        <p class="footer-description">Fazendo desejos doces acontecerem</p>
+      </div>
+        <div class="footer-social">
+          <div class="social-text">Nos acompanhe pelas redes sociais!</div>
+          <div class="insta">
+          <img class="social-icon" src="Img/Home/Insta.png" alt="Social Icon">
+          <p class="social-handle">@omelhorpudim</p></div>
+        </div>
+      </div>
+    </footer>
+
+
+    <script>
+        // Função para mostrar/ocultar as opções baseadas no assunto selecionado
+        function showOptions() {
+          var subject = document.getElementById('subject').value;
+    
+          // Esconde todas as opções
+          document.getElementById('encomenda-options').style.display = 'none';
+          document.getElementById('duvida-options').style.display = 'none';
+          document.getElementById('reclamacao-options').style.display = 'none';
+    
+          // Mostra a opção correspondente ao assunto selecionado
+          if (subject === 'encomenda') {
+            document.getElementById('encomenda-options').style.display = 'block';
+          } else if (subject === 'dúvida') {
+            document.getElementById('duvida-options').style.display = 'block';
+          } else if (subject === 'reclamação') {
+            document.getElementById('reclamacao-options').style.display = 'block';
+          }
+        }
+      </script>
+    
+
+</body>
+</html>
